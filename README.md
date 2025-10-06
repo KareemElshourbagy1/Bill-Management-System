@@ -19,9 +19,5 @@ How to Run
  Clone this link:
   "https://kareemelshourbagy1.github.io/Bill-Management-System/"
 ```
-```
-Image For OutPut:
-![App Screenshot](OutPut.png)
 
-```
 
